@@ -5,8 +5,8 @@ import { EducationTimeline } from '../components/EducationTimeline'
 
 const focus = [
   { title: 'Frontend Development', text: 'Responsive, accessible interfaces with React and TypeScript.' },
-  { title: 'UI Craft & Motion', text: 'Clean layouts and subtle animation that make a site feel alive.' },
-  { title: 'Performance', text: 'Fast-loading pages with lean bundles and good Core Web Vitals.' },
+  { title: 'Backend & Systems', text: 'Scalable APIs, database design, and server logic with C# .NET, PHP, and Node.js.' },
+  { title: 'Performance & Craft', text: 'Clean layouts, lean bundles, and fast-loading web applications.' },
 ]
 
 const list: Variants = { hidden: {}, visible: { transition: { staggerChildren: 0.12 } } }

@@ -50,8 +50,7 @@ export function Hero() {
           </h1>
 
           <AnimatedElement as="p" delay={0.6} fadeDirection="none" className="max-w-sm text-base leading-snug tracking-tight text-slate-700 md:text-lg">
-            <strong className="font-semibold text-slate-900">{site.tagline}</strong> I design and code clean, responsive interfaces with React,
-            TypeScript and Tailwind.
+            <strong className="font-semibold text-slate-900">{site.tagline}</strong> and eager to learn new things in tech.
           </AnimatedElement>
 
           <div className="flex flex-wrap items-center gap-3">

@@ -3,7 +3,7 @@ export const site = {
   firstName: "GabJay",
   role: "Web Developer",
   location: "Philippines",
-  tagline: "I build fast, accessible web experiences.",
+  tagline: "I build, accessible web experiences",
   github: "https://github.com/GaboooOfficial",
   linkedin: "https://www.linkedin.com/in/gabrieljaybobis/",
   email: "gabrieljayb.bobis@gmail.com",
