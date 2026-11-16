@@ -10,7 +10,6 @@ import git from "../assets/tech/git.svg";
 
 export type Tech = {
   name: string;
-  /** Imported SVG url. Leave empty to show a lettered placeholder tile. */
   icon?: string;
 };
 

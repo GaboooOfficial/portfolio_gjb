@@ -1,7 +1,7 @@
 import clsx from "clsx";
 import type { Tech } from "../data/skills";
 
-/** Logo for a tech, or its initials when no SVG has been added yet. */
+/** Logo for a tech. */
 export function TechIcon({ tech, className }: { tech: Tech; className?: string }) {
   if (tech.icon) {
     return (

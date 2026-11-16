@@ -2,7 +2,6 @@ export type Education = {
   years: string
   title: string
   school: string
-  /** Optional school page — opens in a new tab */
   link?: string
   current?: boolean
 }
