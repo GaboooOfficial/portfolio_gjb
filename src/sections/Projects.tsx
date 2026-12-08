@@ -27,10 +27,22 @@ export function Projects() {
             transition={{ duration: 0.6, delay: (i % 2) * 0.12, ease: EASE }}
             className="group custom-shadow flex flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white p-2 transition-transform duration-300 hover:-translate-y-1"
           >
-            {/* Preview area — swap for an <img> screenshot when you have one */}
+            {/* Preview area — screenshot when the project has one, gradient otherwise */}
             <div className="relative flex aspect-[16/10] items-end overflow-hidden rounded-[1.25rem] p-5" style={{ backgroundImage: accents[i % accents.length] }}>
-              <div className="noise pointer-events-none absolute inset-0 opacity-20 mix-blend-overlay" />
-              <span className="relative text-3xl font-semibold leading-tight tracking-tighter text-white/90 transition-transform duration-500 group-hover:-translate-y-1 group-hover:scale-105 sm:text-4xl">
+              {project.image ? (
+                <>
+                  <img
+                    src={project.image}
+                    alt={`${project.title} screenshot`}
+                    loading="lazy"
+                    className="absolute inset-x-0 top-0 max-h-full w-full origin-top object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                </>
+              ) : (
+                <div className="noise pointer-events-none absolute inset-0 opacity-20 mix-blend-overlay" />
+              )}
+              <span className="relative text-3xl font-semibold leading-tight tracking-tighter text-white/90 drop-shadow-sm transition-transform duration-500 group-hover:-translate-y-1 group-hover:scale-105 sm:text-4xl">
                 {project.title}
               </span>
             </div>
