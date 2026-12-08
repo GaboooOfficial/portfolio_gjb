@@ -2,17 +2,11 @@ import type { Project } from "../types/project";
 
 export const projects: Project[] = [
   {
-    title: "Project One",
+    title: "ExpressVPN Clone",
     description:
-      "Short summary of what this project does and the problem it solves.",
-    tech: ["React", "TypeScript", "Tailwind"],
-    liveUrl: "#",
-    repoUrl: "#",
-  },
-  {
-    title: "Project Two",
-    description:
-      "Short summary of what this project does and the problem it solves.",
-    tech: ["React", "TypeScript"],
+      "A pixel-focused recreation of the ExpressVPN landing page, built with pure HTML and CSS to sharpen my layout, responsive design and styling fundamentals — no frameworks, no JavaScript.",
+    tech: ["HTML", "CSS", "Responsive Design"],
+    liveUrl: "https://expressvpn-clone.vercel.app",
+    repoUrl: "https://github.com/GaboooOfficial/ExpressVPN-Clone",
   },
 ];

@@ -30,7 +30,7 @@ export function Projects() {
             {/* Preview area — swap for an <img> screenshot when you have one */}
             <div className="relative flex aspect-[16/10] items-end overflow-hidden rounded-[1.25rem] p-5" style={{ backgroundImage: accents[i % accents.length] }}>
               <div className="noise pointer-events-none absolute inset-0 opacity-20 mix-blend-overlay" />
-              <span className="relative text-5xl font-semibold tracking-tighter text-white/90 transition-transform duration-500 group-hover:-translate-y-1 group-hover:scale-105">
+              <span className="relative text-3xl font-semibold leading-tight tracking-tighter text-white/90 transition-transform duration-500 group-hover:-translate-y-1 group-hover:scale-105 sm:text-4xl">
                 {project.title}
               </span>
             </div>
@@ -44,8 +44,8 @@ export function Projects() {
                   </li>
                 ))}
               </ul>
-              {(project.liveUrl || project.repoUrl) && (
-                <div className="mt-auto flex gap-2 pt-2">
+              {(project.liveUrl || project.repoUrl || project.status) && (
+                <div className="mt-auto flex flex-wrap items-center gap-2 pt-2">
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="bubble-hover active items-center gap-1.5 bg-black px-3.5 py-2 text-sm font-medium text-white">
                       Live <ArrowUpRight width={14} height={14} />
@@ -55,6 +55,12 @@ export function Projects() {
                     <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="bubble-hover items-center gap-1.5 border border-gray-200 px-3.5 py-2 text-sm font-medium text-slate-900">
                       <GithubIcon width={14} height={14} /> Code
                     </a>
+                  )}
+                  {!project.liveUrl && project.status && (
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-500">
+                      <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
+                      {project.status}
+                    </span>
                   )}
                 </div>
               )}
